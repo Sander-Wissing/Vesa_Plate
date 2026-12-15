@@ -1,8 +1,8 @@
 # VESA Plate
 
-Universal VESA mount plates and a freestanding aluminium-extrusion monitor/TV stand for a sim racing cockpit. The stand straddles a 600 mm wide cockpit.
+Universal VESA mount plates for mounting a monitor or TV to aluminium extrusion. They're used on the freestanding [Monitor_Stand](https://github.com/Sander-Wissing/Monitor_Stand) for a sim racing cockpit.
 
-![Stand with a 43" TV](images/stand_front.png)
+![TV plate](images/plate_tv.png)
 
 ## Plates
 
@@ -36,17 +36,8 @@ Avoid a 4080 crossbar standing on edge: the 75×75 screw heads would hit it.
 | `drawings/vesa_plate_drawing.pdf` | Drilling drawing. The monitor plate page is 1:1 on A3 (print at 100% and check the 100 mm bar). The TV plate page has a coordinate table |
 | `drawings/make_drawing.py` | Script that generates the drawing (matplotlib) |
 | `openscad/vesa_plate.scad` | OpenSCAD fallback version of the plates |
-| `openscad/monitor_stand.scad` | Stand assembly model (used for the render) |
+| `images/plate_tv.png` | Preview of the TV plate DXF |
 
-## Stand cut list
+## Stand
 
-| Qty | Part | Length | Notes |
-|---|---|---|---|
-| 2 | 4080 feet | 600 mm | Laid flat, with M8 levelling feet on T-nuts in the bottom slot |
-| 2 | 4080 uprights | 1000 mm | 80 mm deep front to back, standing on the inner half of each foot |
-| 1 | 4040 crossbar | 700 mm | Front flush with the uprights; slides up and down to set the height |
-| 14 | 40-series corner brackets | | 3 per crossbar end (top, bottom, rear) and 4 per foot |
-
-- **Clearance:** 700 mm between the uprights and between the feet, which is 50 mm each side of a 600 mm cockpit. Overall width is 860 mm.
-- **Profile choice:** 2040 is fine for the crossbar. For the uprights it's too flexible with a 43" TV: an estimated sway of about 8 Hz, against about 29 Hz for 4080.
-- **Height:** set the crossbar so the middle of the screen is at or just below eye level.
+The stand this plate bolts to (cut list, joints, model) is in [Sander-Wissing/Monitor_Stand](https://github.com/Sander-Wissing/Monitor_Stand).
